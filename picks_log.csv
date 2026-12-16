@@ -769,17 +769,17 @@ Powerball,2026-12-12,2026-12-11T02:52:08+00:00,high/low balance,5,18,45,46,69,8,
 Powerball,2026-12-12,2026-12-11T02:52:08+00:00,no consecutive numbers,26,35,52,54,58,7,resolved,1,0,,0
 Powerball,2026-12-12,2026-12-11T02:52:08+00:00,pair co-occurrence,21,28,32,61,64,14,resolved,0,0,,0
 Powerball,2026-12-12,2026-12-11T02:52:08+00:00,adaptive feedback (own hit history),1,3,34,44,51,23,resolved,1,0,,0
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,random (quick-pick baseline),16,35,46,63,66,17,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,hot numbers (full history),10,18,40,42,49,12,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,hot numbers (last 26 draws),10,33,49,57,68,16,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,cold / overdue numbers,1,9,20,28,67,15,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,frequency-weighted,38,44,52,58,64,13,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,sum-range targeting,8,25,33,50,60,22,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,odd/even balance,11,15,56,62,64,22,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,high/low balance,5,8,17,53,67,11,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,no consecutive numbers,6,12,27,40,59,21,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,pair co-occurrence,10,18,40,42,49,12,pending,,,,
-Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,adaptive feedback (own hit history),9,29,33,43,66,3,pending,,,,
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,random (quick-pick baseline),16,35,46,63,66,17,resolved,0,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,hot numbers (full history),10,18,40,42,49,12,resolved,1,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,hot numbers (last 26 draws),10,33,49,57,68,16,resolved,1,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,cold / overdue numbers,1,9,20,28,67,15,resolved,0,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,frequency-weighted,38,44,52,58,64,13,resolved,1,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,sum-range targeting,8,25,33,50,60,22,resolved,1,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,odd/even balance,11,15,56,62,64,22,resolved,0,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,high/low balance,5,8,17,53,67,11,resolved,0,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,no consecutive numbers,6,12,27,40,59,21,resolved,0,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,pair co-occurrence,10,18,40,42,49,12,resolved,1,0,,0
+Mega Millions,2026-12-15,2026-12-13T01:32:05+00:00,adaptive feedback (own hit history),9,29,33,43,66,3,resolved,0,0,,0
 Powerball,2026-12-14,2026-12-14T01:19:07+00:00,random (quick-pick baseline),5,10,12,40,44,8,resolved,0,0,,0
 Powerball,2026-12-14,2026-12-14T01:19:07+00:00,hot numbers (full history),21,28,32,61,64,14,resolved,0,0,,0
 Powerball,2026-12-14,2026-12-14T01:19:07+00:00,hot numbers (last 26 draws),1,3,34,44,51,23,resolved,1,0,,0
@@ -802,3 +802,14 @@ Powerball,2026-12-16,2026-12-15T07:00:41+00:00,high/low balance,3,18,38,46,48,6,
 Powerball,2026-12-16,2026-12-15T07:00:41+00:00,no consecutive numbers,20,23,55,57,61,15,pending,,,,
 Powerball,2026-12-16,2026-12-15T07:00:41+00:00,pair co-occurrence,21,28,32,61,64,14,pending,,,,
 Powerball,2026-12-16,2026-12-15T07:00:41+00:00,adaptive feedback (own hit history),1,19,44,51,60,23,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,random (quick-pick baseline),2,5,35,36,50,10,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,hot numbers (full history),10,18,40,42,49,12,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,hot numbers (last 26 draws),10,24,33,49,68,1,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,cold / overdue numbers,1,9,20,28,67,15,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,frequency-weighted,12,34,46,63,69,10,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,sum-range targeting,18,19,27,41,68,2,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,odd/even balance,26,41,48,49,52,2,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,high/low balance,3,16,18,46,68,23,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,no consecutive numbers,3,19,36,57,66,20,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,pair co-occurrence,10,18,40,42,49,12,pending,,,,
+Mega Millions,2026-12-18,2026-12-16T04:30:44+00:00,adaptive feedback (own hit history),11,30,39,53,56,20,pending,,,,
