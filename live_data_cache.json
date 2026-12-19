@@ -1,17 +1,17 @@
 {
   "megamillions": {
-    "last_draw_date": "2026-12-15",
+    "last_draw_date": "2026-12-18",
     "last_draw_numbers": [
-      10,
-      22,
-      24,
-      58,
-      60
+      17,
+      48,
+      50,
+      55,
+      70
     ],
-    "last_draw_mega_ball": 6,
+    "last_draw_mega_ball": 13,
     "last_draw_winners": 0,
-    "next_jackpot_annuity": 70000000.0,
-    "next_jackpot_cash": 29600000.0
+    "next_jackpot_annuity": 80000000.0,
+    "next_jackpot_cash": 33500000.0
   },
   "powerball": {
     "draw_date": "12/19/2026",
