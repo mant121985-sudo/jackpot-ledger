@@ -14,19 +14,19 @@
     "next_jackpot_cash": 33500000.0
   },
   "powerball": {
-    "draw_date": "12/19/2026",
-    "annuity": 60000000.0,
-    "cash": 25700000.0,
+    "draw_date": "12/21/2026",
+    "annuity": 72000000.0,
+    "cash": 30400000.0,
     "last_draw": {
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "whites": [
-        1,
-        12,
-        15,
-        28,
-        67
+        6,
+        50,
+        54,
+        58,
+        66
       ],
-      "powerball": 16
+      "powerball": 25
     }
   }
 }
